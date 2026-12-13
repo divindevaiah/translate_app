@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">During a phone or WhatsApp call, takes the other person’s voice from the call (through the helper started from the PC), recognizes German speech offline and shows an English translation on top of the screen. Nothing is recorded or stored.</string>
+</resources>
